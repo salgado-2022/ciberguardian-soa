@@ -1,0 +1,28 @@
+{
+  "name": "@ciberguardian/qr-scanner-service",
+  "version": "1.0.0",
+  "description": "Servicio de Escaneo de QR de CiberGuardian (puerto 3003)",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "dev": "npx tsx src/index.ts",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "@ciberguardian/domain": "*",
+    "@ciberguardian/shared-types": "*",
+    "@ciberguardian/shared-utils": "*",
+    "axios": "^1.9.0",
+    "express": "^5.1.0",
+    "zod": "^3.25.67"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/jest": "^30.0.0",
+    "jest": "^30.3.0",
+    "ts-jest": "^29.4.9",
+    "typescript": "^6.0.3"
+  },
+  "license": "MIT"
+}

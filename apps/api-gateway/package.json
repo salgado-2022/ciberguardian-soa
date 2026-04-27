@@ -1,0 +1,29 @@
+{
+  "name": "@ciberguardian/api-gateway",
+  "version": "1.0.0",
+  "description": "API Gateway de CiberGuardian — punto de entrada único (puerto 8000)",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "dev": "npx tsx src/index.ts",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "@ciberguardian/shared-types": "*",
+    "@ciberguardian/shared-utils": "*",
+    "axios": "^1.9.0",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "zod": "^3.25.67"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/jest": "^30.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "jest": "^30.3.0",
+    "ts-jest": "^29.4.9",
+    "typescript": "^6.0.3"
+  },
+  "license": "MIT"
+}

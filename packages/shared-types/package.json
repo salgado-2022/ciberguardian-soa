@@ -1,0 +1,15 @@
+{
+  "name": "@ciberguardian/shared-types",
+  "version": "1.0.0",
+  "description": "DTOs y tipos TypeScript compartidos entre servicios de CiberGuardian",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "files": [
+    "dist"
+  ],
+  "license": "MIT"
+}

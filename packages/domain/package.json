@@ -1,0 +1,18 @@
+{
+  "name": "@ciberguardian/domain",
+  "version": "1.0.0",
+  "description": "Entidades de dominio e interfaces Repository de CiberGuardian",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@ciberguardian/shared-types": "*"
+  },
+  "license": "MIT"
+}

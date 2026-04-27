@@ -1,0 +1,26 @@
+{
+  "name": "@ciberguardian/shared-utils",
+  "version": "1.0.0",
+  "description": "Utilidades compartidas entre servicios de CiberGuardian: logger, caché, hashing, errores",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "test": "jest --forceExit"
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "pino": "^9.6.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/jest": "^30.0.0",
+    "jest": "^30.3.0",
+    "pino-pretty": "^13.0.0",
+    "ts-jest": "^29.4.9"
+  },
+  "license": "MIT"
+}

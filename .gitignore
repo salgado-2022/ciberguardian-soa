@@ -1,0 +1,42 @@
+# =============================================
+# CiberGuardian — .gitignore
+# =============================================
+
+# --- Dependencias ---
+node_modules/
+.kiro/
+.vscode/
+
+# --- Build / Compilación ---
+dist/
+
+# --- Claves RSA (se generan con npm run generate-keys) ---
+keys/
+
+# --- Datos locales SQLite ---
+data/
+
+# --- Variables de entorno (contienen secretos) ---
+.env
+
+# --- Logs ---
+*.log
+logs/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- IDE ---
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Coverage de pruebas ---
+coverage/
+
+# --- Archivos temporales ---
+*.tmp
+*.bak

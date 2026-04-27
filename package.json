@@ -1,0 +1,43 @@
+{
+  "name": "ciberguardian-soa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CiberGuardian — Verificador de Seguridad Digital para Ciudadanos Colombianos",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "generate-keys": "npx tsx generate-keys.ts",
+    "dev": "npx tsx generate-keys.ts && concurrently -n gw,auth,url,file,qr,notif,reports,content -c blue,green,yellow,magenta,cyan,red,white,gray \"npm run dev:gateway\" \"npm run dev:auth\" \"npm run dev:url-analysis\" \"npm run dev:file-analysis\" \"npm run dev:qr-scanner\" \"npm run dev:notifications\" \"npm run dev:reports\" \"npm run dev:content\"",
+    "dev:gateway": "npx tsx apps/api-gateway/src/index.ts",
+    "dev:auth": "npx tsx apps/auth-service/src/index.ts",
+    "dev:url-analysis": "npx tsx apps/url-analysis-service/src/index.ts",
+    "dev:file-analysis": "npx tsx apps/file-analysis-service/src/index.ts",
+    "dev:qr-scanner": "npx tsx apps/qr-scanner-service/src/index.ts",
+    "dev:notifications": "npx tsx apps/notifications-service/src/index.ts",
+    "dev:reports": "npx tsx apps/reports-service/src/index.ts",
+    "dev:content": "npx tsx apps/content-service/src/index.ts",
+    "build": "npm run build --workspaces --if-present",
+    "clean": "rm -rf node_modules packages/*/node_modules apps/*/node_modules"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "ciberguardian",
+    "cybersecurity",
+    "soa",
+    "colombia"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "concurrently": "^9.2.1",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
